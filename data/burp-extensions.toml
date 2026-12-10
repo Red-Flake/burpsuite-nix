@@ -1825,11 +1825,11 @@ hash = "sha256-wU1fyWj9cA5CgKyChNfVW+6zOagr3E+lQ2nAKHqXjrw="
 serialversion = "12"
 extensiontype = "1"
 
-[mcp-server-scanner."2.2.0"]
+[mcp-server-scanner."2.3.1"]
 name = "MCP Server Scanner"
 uuid = "331a84edb4134705ad2ef25b90f626f2"
-hash = "sha256-0SwScTr1h/bQmuU35G2PtDxgiGZsfkpZF/x8RLmJ0Ng="
-serialversion = "8"
+hash = "sha256-f1fCeNkze4UUpxfJ4VewJ2PNzPom0oNYLLSwjyZm+E4="
+serialversion = "10"
 extensiontype = "1"
 
 [message-pack."1.0"]
@@ -2483,11 +2483,11 @@ hash = "sha256-iFOCjJuxaPDwxpr5E2gb9Wcuk7l2GmzMqZIMdGPjHck="
 serialversion = "1"
 extensiontype = "2"
 
-[reverse-shell-receiver."1.0.0"]
+[reverse-shell-receiver."1.0.1"]
 name = "Reverse Shell Receiver"
 uuid = "93dc0a922a9b4b3f994a8fc881509093"
-hash = "sha256-JcAuKTh8wpaglsqoIwDdgGSJK7C8R7d+WATqIVUxH8k="
-serialversion = "1"
+hash = "sha256-awRP2NyTStPYipn84Yzw06bCvBOeVf9vofLy9FIOs54="
+serialversion = "4"
 extensiontype = "1"
 
 [route-vul-scan."1.4"]
